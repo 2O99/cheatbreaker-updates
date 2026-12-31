@@ -1,6 +1,6 @@
-# CheatBreaker Launcher — downloads
+# Fosco Client — downloads
 
-Baixe o launcher: [CheatBreaker-Launcher.zip](https://github.com/2O99/cheatbreaker-updates/raw/main/CheatBreaker-Launcher.zip) (tem o `CheatBreaker Launcher.exe` e o LEIA-ME).
+Baixe o launcher: [CheatBreaker-Launcher.zip](https://github.com/2O99/cheatbreaker-updates/raw/main/CheatBreaker-Launcher.zip) (tem o `Fosco Client.exe`).
 
 O launcher lê `latest.json` deste repositório toda vez que abre. Se o `CheatBreaker-Launcher.exe` daqui for diferente do dele, ele baixa este, se troca e abre de novo sozinho.
 
