@@ -5,9 +5,9 @@
     "url": "https://raw.githubusercontent.com/2O99/cheatbreaker-updates/main/CheatBreaker-Launcher.exe"
   },
   "pak": {
-    "sha1": "0e2a7472ba7c50f21b930167a2e6718a82444e4a",
-    "size": 28916138,
+    "sha1": "7e6ba67aae6a3cabd228709d936c8de584ecd4b7",
+    "size": 28952213,
     "url": "https://raw.githubusercontent.com/2O99/cheatbreaker-updates/main/cheatbreaker.pak"
   },
-  "version": "2026.12.31-6"
+  "version": "2026.12.31-7"
 }
