@@ -1,8 +1,13 @@
 {
   "launcher": {
-    "sha1": "17cc50b70a09436e2859b506e8e985693bb52d70",
-    "size": 35665946,
+    "sha1": "2fb23a8745fea1647ee5ab40d547ca703a3c0d99",
+    "size": 6908928,
     "url": "https://raw.githubusercontent.com/2O99/cheatbreaker-updates/main/CheatBreaker-Launcher.exe"
   },
-  "version": "2026.12.31-4"
+  "pak": {
+    "sha1": "5fad77df080a8c762097681c8f5061c7074fc848",
+    "size": 28848902,
+    "url": "https://raw.githubusercontent.com/2O99/cheatbreaker-updates/main/cheatbreaker.pak"
+  },
+  "version": "2026.12.31-5"
 }
